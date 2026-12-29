@@ -1,0 +1,126 @@
+cabal-version:      3.0
+name:               ec0mmerce-haskell
+version:            0.1.0.0
+build-type:         Simple
+synopsis:           E-commerce microservice in Haskell
+
+executable ec0mmerce-haskell
+  main-is:          Main.hs
+  hs-source-dirs:   src
+  default-language: Haskell2010
+  ghc-options:      -Wall -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      base >=4.14 && <5
+    , aeson
+    , bytestring
+    , http-types
+    , postgresql-simple
+    , resource-pool
+    , scientific
+    , servant
+    , servant-server
+    , servant-swagger
+    , swagger2
+    , text
+    , time
+    , transformers
+    , wai
+    , warp
+    , http-client
+    , http-client-tls
+    , http-types
+  other-modules:
+      Ecommerce.Domain.Customer
+      Ecommerce.Domain.Supplier
+      Ecommerce.Domain.Product
+      Ecommerce.Domain.Sale
+      Ecommerce.Domain.Payment
+      Ecommerce.DB.Connection
+      Ecommerce.Service.CustomerService
+      Ecommerce.Service.SupplierService
+      Ecommerce.Service.ProductService
+      Ecommerce.Service.SaleService
+      Ecommerce.Service.PaymentService
+      Ecommerce.API.Types
+      Ecommerce.API.Server
+      Ecommerce.Service.Stripr.Types
+      Ecommerce.Service.Stripr.Client
+      Ecommerce.Service.Stripr
+      Ecommerce.Service.Stripr.Resources.Account
+      Ecommerce.Service.Stripr.Resources.AccountLinks
+      Ecommerce.Service.Stripr.Resources.AccountSessions
+      Ecommerce.Service.Stripr.Resources.Accounts
+      Ecommerce.Service.Stripr.Resources.ApplePay
+      Ecommerce.Service.Stripr.Resources.ApplicationFees
+      Ecommerce.Service.Stripr.Resources.Apps
+      Ecommerce.Service.Stripr.Resources.Balance
+      Ecommerce.Service.Stripr.Resources.BalanceSettings
+      Ecommerce.Service.Stripr.Resources.BalanceTransactions
+      Ecommerce.Service.Stripr.Resources.Billing
+      Ecommerce.Service.Stripr.Resources.BillingPortal
+      Ecommerce.Service.Stripr.Resources.Charges
+      Ecommerce.Service.Stripr.Resources.Checkout
+      Ecommerce.Service.Stripr.Resources.Climate
+      Ecommerce.Service.Stripr.Resources.ConfirmationTokens
+      Ecommerce.Service.Stripr.Resources.CountrySpecs
+      Ecommerce.Service.Stripr.Resources.Coupons
+      Ecommerce.Service.Stripr.Resources.CreditNotes
+      Ecommerce.Service.Stripr.Resources.CustomerSessions
+      Ecommerce.Service.Stripr.Resources.Customers
+      Ecommerce.Service.Stripr.Resources.Disputes
+      Ecommerce.Service.Stripr.Resources.Entitlements
+      Ecommerce.Service.Stripr.Resources.EphemeralKeys
+      Ecommerce.Service.Stripr.Resources.Events
+      Ecommerce.Service.Stripr.Resources.ExchangeRates
+      Ecommerce.Service.Stripr.Resources.ExternalAccounts
+      Ecommerce.Service.Stripr.Resources.FileLinks
+      Ecommerce.Service.Stripr.Resources.Files
+      Ecommerce.Service.Stripr.Resources.FinancialConnections
+      Ecommerce.Service.Stripr.Resources.Forwarding
+      Ecommerce.Service.Stripr.Resources.Identity
+      Ecommerce.Service.Stripr.Resources.InvoicePayments
+      Ecommerce.Service.Stripr.Resources.InvoiceRenderingTemplates
+      Ecommerce.Service.Stripr.Resources.Invoiceitems
+      Ecommerce.Service.Stripr.Resources.Invoices
+      Ecommerce.Service.Stripr.Resources.Issuing
+      Ecommerce.Service.Stripr.Resources.LinkAccountSessions
+      Ecommerce.Service.Stripr.Resources.LinkedAccounts
+      Ecommerce.Service.Stripr.Resources.Mandates
+      Ecommerce.Service.Stripr.Resources.PaymentAttemptRecords
+      Ecommerce.Service.Stripr.Resources.PaymentIntents
+      Ecommerce.Service.Stripr.Resources.PaymentLinks
+      Ecommerce.Service.Stripr.Resources.PaymentMethodConfigurations
+      Ecommerce.Service.Stripr.Resources.PaymentMethodDomains
+      Ecommerce.Service.Stripr.Resources.PaymentMethods
+      Ecommerce.Service.Stripr.Resources.PaymentRecords
+      Ecommerce.Service.Stripr.Resources.Payouts
+      Ecommerce.Service.Stripr.Resources.Plans
+      Ecommerce.Service.Stripr.Resources.Prices
+      Ecommerce.Service.Stripr.Resources.ProductCatalog
+      Ecommerce.Service.Stripr.Resources.Products
+      Ecommerce.Service.Stripr.Resources.PromotionCodes
+      Ecommerce.Service.Stripr.Resources.Quotes
+      Ecommerce.Service.Stripr.Resources.Radar
+      Ecommerce.Service.Stripr.Resources.Refunds
+      Ecommerce.Service.Stripr.Resources.Reporting
+      Ecommerce.Service.Stripr.Resources.Reviews
+      Ecommerce.Service.Stripr.Resources.SetupAttempts
+      Ecommerce.Service.Stripr.Resources.SetupIntents
+      Ecommerce.Service.Stripr.Resources.ShippingRates
+      Ecommerce.Service.Stripr.Resources.Sigma
+      Ecommerce.Service.Stripr.Resources.Sources
+      Ecommerce.Service.Stripr.Resources.SubscriptionItems
+      Ecommerce.Service.Stripr.Resources.SubscriptionSchedules
+      Ecommerce.Service.Stripr.Resources.Subscriptions
+      Ecommerce.Service.Stripr.Resources.Tax
+      Ecommerce.Service.Stripr.Resources.TaxCodes
+      Ecommerce.Service.Stripr.Resources.TaxIds
+      Ecommerce.Service.Stripr.Resources.TaxRates
+      Ecommerce.Service.Stripr.Resources.Terminal
+      Ecommerce.Service.Stripr.Resources.TestHelpers
+      Ecommerce.Service.Stripr.Resources.ThreeDSecure
+      Ecommerce.Service.Stripr.Resources.Tokens
+      Ecommerce.Service.Stripr.Resources.Topups
+      Ecommerce.Service.Stripr.Resources.Transfers
+      Ecommerce.Service.Stripr.Resources.Treasury
+      Ecommerce.Service.Stripr.Resources.WebhookEndpoints

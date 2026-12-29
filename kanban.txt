@@ -1,0 +1,18 @@
+Precisamos implementar um microserviço chamado ec0mmerce-haskell que é um
+microserviço Haskell que deve atender um e-commerce
+Ele deve possuir:
+
+- camada de serviços que deve processar dados me Postgres db
+e deve usar metodos com queries Sql nativas
+- deve usar arquitetura de bound context que deve ter o seguintes domínios:
+* Vendas
+* Clientes
+* Fornecedores
+* Produtos
+* Payments
+
+- deve possuir um Swagger UI para que possa ser acessivel em web-browser
+- deve rodar a aplicação na porta 7878
+- deve criar um docker compose di Postgres que deve rodar na porta 5555( eve usar autenticação e volume)
+
+

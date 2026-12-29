@@ -1,0 +1,6 @@
+dist-newstyle/
+.cabal/
+.ghc.environment.*
+build.out
+build.status
+.env
